@@ -1,6 +1,6 @@
 """English prompt templates transcribed from Supplementary Tables S9 and S10.
 
-Templates retain the reported prediction horizons and output field names.
+Both score predictions target 12 months after ACLR. Output field names are unchanged.
 Runtime record names and clinical values are passed through without translation.
 """
 import json
