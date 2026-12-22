@@ -130,9 +130,6 @@ names returned by the retrieval model.
 
 The retrieval adapter maps the appendix output keys to the existing internal
 `selected_documents` and `document` fields. This preserves source-record lookup.
-The revised Tegner and ACL-RSI prompts both target 12 months after ACLR.
-The previously reported predictions were generated with earlier prompts and
-evaluated against the scores recorded at the 12-month follow-up.
 
 Clinical input supplied to the agent must be restricted to information available
 by discharge. Recorded postoperative outcome scores are evaluation labels, not
